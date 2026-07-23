@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="es-EC">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Comunidad y Conductores | ExpressGO</title>
+  <meta name="description" content="Conoce los beneficios para la comunidad de ExpressGO: GoPoints, ExpressPass, y programas de crecimiento para conductores verificados.">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* =====================================================
+       CONDUCTORES EXPRESSGO: BENEFICIOS Y TESTIMONIOS
+    ===================================================== */
+    .driver-experience-section{
+      margin-top:70px;
+      padding:56px;
+      border:1px solid rgba(255,255,255,.08);
+      border-radius:30px;
+      background:
+        radial-gradient(circle at 90% 5%, rgba(140,191,38,.16), transparent 32%),
+        linear-gradient(145deg, rgba(18,25,31,.98), rgba(11,15,20,.98));
+      overflow:hidden;
+    }
+
+    .driver-experience-hero{
+      display:grid;
+      grid-template-columns:.85fr 1.35fr;
+      gap:42px;
+      align-items:center;
+    }
+
+    .driver-experience-title{
+      margin:12px 0 18px;
+      font-size:clamp(34px,4vw,58px);
+      line-height:1.05;
+    }
+
+    .driver-experience-title span{
+      color:var(--color-primary);
+    }
+
+    .driver-team-photo{
+      width:100%;
+      min-height:330px;
+      border-radius:24px;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.10);
+      background:#12191f;
+    }
+
+    .driver-team-photo img{
+      width:100%;
+      height:100%;
+      min-height:330px;
+      display:block;
+      object-fit:cover;
+      object-position:center;
+    }
+
+    .driver-benefits-row{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:14px;
+      margin-top:28px;
+    }
+
+    .driver-benefit{
+      padding:20px;
+      border-radius:18px;
+      border:1px solid rgba(255,255,255,.08);
+      background:rgba(18,25,31,.88);
+    }
+
+    .driver-benefit i{
+      width:25px;
+      height:25px;
+      color:var(--color-primary);
+      margin-bottom:12px;
+    }
+
+    .driver-benefit strong{
+      display:block;
+      margin-bottom:7px;
+      color:#fff;
+    }
+
+    .driver-benefit p{
+      margin:0;
+      color:var(--color-gray);
+      font-size:14px;
+      line-height:1.55;
+    }
+
+    .driver-testimonials-heading{
+      margin:60px 0 26px;
+      text-align:center;
+    }
+
+    .driver-testimonials-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:22px;
+    }
+
+    .driver-testimonial-card{
+      display:flex;
+      flex-direction:column;
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,.09);
+      border-radius:22px;
+      background:#12191f;
+    }
+
+    .driver-testimonial-content{
+      padding:24px;
+      flex:1;
+    }
+
+    .driver-profile{
+      display:flex;
+      align-items:center;
+      gap:14px;
+      margin-bottom:16px;
+    }
+
+    .driver-avatar{
+      width:62px;
+      height:62px;
+      flex-shrink:0;
+      border-radius:50%;
+      object-fit:cover;
+      border:3px solid var(--color-primary);
+    }
+
+    .driver-profile h4{
+      margin:0 0 4px;
+      color:#fff;
+      font-size:18px;
+    }
+
+    .driver-city{
+      color:var(--color-primary);
+      font-size:13px;
+      font-weight:700;
+    }
+
+    .driver-stars{
+      color:var(--color-primary);
+      letter-spacing:2px;
+      margin-bottom:13px;
+    }
+
+    .driver-comment{
+      color:var(--color-text-light);
+      line-height:1.7;
+      font-size:15px;
+      margin:0;
+    }
+
+    .driver-van-photo{
+      width:100%;
+      height:170px;
+      object-fit:cover;
+      display:block;
+      border-top:1px solid rgba(255,255,255,.08);
+    }
+
+    .driver-demo-note{
+      margin:24px 0 0;
+      color:var(--color-gray);
+      font-size:12px;
+      text-align:center;
+    }
+
+    @media(max-width:1000px){
+      .driver-experience-section{padding:36px;}
+      .driver-experience-hero{grid-template-columns:1fr;}
+      .driver-benefits-row{grid-template-columns:repeat(2,1fr);}
+      .driver-testimonials-grid{grid-template-columns:1fr;}
+    }
+
+    @media(max-width:600px){
+      .driver-experience-section{
+        margin-top:45px;
+        padding:24px 16px;
+        border-radius:22px;
+      }
+      .driver-benefits-row{grid-template-columns:1fr;}
+      .driver-team-photo,
+      .driver-team-photo img{min-height:230px;}
+    }
+  </style>
+
+
+  <style>
+    /* Cuadrícula compacta para las tarjetas de conductores */
+    #conductores .comunidad-cards-grid{
+      grid-template-columns:repeat(2,minmax(0,1fr));
+      align-items:stretch;
+      gap:28px;
+    }
+
+    #conductores .comunidad-block-card{
+      height:100%;
+      display:flex;
+      flex-direction:column;
+    }
+
+    @media(max-width:850px){
+      #conductores .comunidad-cards-grid{
+        grid-template-columns:1fr;
+      }
+    }
+  </style>
+
+
+<style>
+.comunidad-list-item{
+display:flex;
+align-items:flex-start;
+gap:10px;
+}
+.comunidad-list-item i{
+flex:0 0 18px;
+margin-top:3px;
+}
+</style>
+
+
+  <style>
+    /* Alineación limpia de la tarjeta Bonificaciones por desempeño */
+    .bonus-performance-card .bonus-performance-list{
+      display:flex;
+      flex-direction:column;
+      gap:16px;
+      margin-top:18px;
+      padding:0;
+    }
+
+    .bonus-performance-card .bonus-performance-list .comunidad-list-item{
+      display:grid !important;
+      grid-template-columns:20px minmax(0,1fr);
+      column-gap:12px;
+      align-items:start;
+      margin:0;
+      padding:0;
+      line-height:1.65;
+    }
+
+    .bonus-performance-card .bonus-performance-list .comunidad-list-item i{
+      width:18px;
+      height:18px;
+      margin:4px 0 0 0;
+      flex:none;
+      color:var(--color-primary);
+    }
+
+    .bonus-performance-card .bonus-performance-list .comunidad-list-item span{
+      display:block;
+      min-width:0;
+      color:#fff;
+    }
+
+    .bonus-performance-card .bonus-performance-list .comunidad-list-item strong{
+      display:inline;
+      white-space:normal;
+    }
+  </style>
+
+
+<style>
+/* Compactar espacio entre hero y programa de conductores */
+.services-hero{
+    min-height:320px !important;
+    padding-bottom:35px !important;
+}
+.services-hero + section,
+.hero-links,
+.ecosystem-links{
+    margin-top:0 !important;
+}
+.hero-links ul,
+.ecosystem-links ul{
+    margin:16px 0 10px 0 !important;
+}
+.section-padding{
+    padding-top:45px;
+}
+</style>
+
+
+<style id="comunidad-hero-layout-fix">
+/* Portada de Comunidad: texto + imagen existente del proyecto */
+.comunidad-hero{
+  min-height:520px !important;
+  padding:70px 0 64px !important;
+  display:flex;
+  align-items:center;
+}
+.comunidad-hero-grid{
+  display:grid;
+  grid-template-columns:minmax(0, .95fr) minmax(420px, 1.05fr);
+  gap:58px;
+  align-items:center;
+}
+.comunidad-hero-copy{
+  max-width:720px;
+}
+.comunidad-hero-copy h1{
+  font-size:clamp(46px, 5vw, 72px) !important;
+  margin:0 0 22px !important;
+  line-height:1.04;
+}
+.comunidad-hero-copy .description{
+  max-width:690px;
+  margin:0;
+  font-size:18px;
+  line-height:1.75;
+}
+.comunidad-hero-image{
+  position:relative;
+  min-height:390px;
+  border-radius:28px;
+  overflow:hidden;
+  border:1px solid rgba(168,242,60,.22);
+  background:#111820;
+  box-shadow:0 28px 65px rgba(0,0,0,.38);
+}
+.comunidad-hero-image img{
+  width:100%;
+  height:100%;
+  min-height:390px;
+  display:block;
+  object-fit:cover;
+  object-position:center;
+}
+.comunidad-hero-image::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(180deg,transparent 52%,rgba(6,11,15,.80) 100%);
+  pointer-events:none;
+}
+.comunidad-hero-badge{
+  position:absolute;
+  left:22px;
+  bottom:22px;
+  z-index:2;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:11px 16px;
+  border-radius:999px;
+  color:#fff;
+  background:rgba(11,15,20,.88);
+  border:1px solid rgba(168,242,60,.28);
+  font-size:14px;
+  font-weight:700;
+  backdrop-filter:blur(10px);
+}
+.comunidad-hero-badge i{width:19px;height:19px;color:var(--color-primary-bright);}
+
+/* Barra de navegación de Comunidad */
+.services-index-bar{
+  position:sticky;
+  top:104px;
+  z-index:900;
+  background:rgba(11,15,20,.96);
+  border-top:1px solid rgba(255,255,255,.05);
+  border-bottom:1px solid rgba(255,255,255,.08);
+  backdrop-filter:blur(16px);
+}
+.index-bar-container{
+  min-height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.index-bar-links{
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:14px;
+  margin:0;
+  padding:0;
+  list-style:none;
+}
+.index-bar-link{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-width:210px;
+  padding:12px 22px;
+  border-radius:999px;
+  color:var(--color-text-light);
+  background:rgba(255,255,255,.035);
+  border:1px solid rgba(255,255,255,.08);
+  font-size:15px;
+  font-weight:700;
+  white-space:nowrap;
+}
+.index-bar-link i{width:19px;height:19px;}
+.index-bar-link:hover,
+.index-bar-link.active{
+  color:#101820;
+  background:var(--color-primary);
+  border-color:var(--color-primary);
+  box-shadow:0 8px 22px rgba(140,191,38,.18);
+}
+
+/* Reduce el espacio vacío antes del primer bloque */
+.comunidad-blocks-wrapper{padding-top:54px !important;}
+#conductores .driver-experience-section{margin-top:0;}
+
+@media(max-width:980px){
+  .comunidad-hero{min-height:auto !important;padding:55px 0 48px !important;}
+  .comunidad-hero-grid{grid-template-columns:1fr;gap:34px;}
+  .comunidad-hero-copy{text-align:center;margin:0 auto;}
+  .comunidad-hero-copy .description{margin:0 auto;}
+  .comunidad-hero-image{min-height:330px;}
+  .comunidad-hero-image img{min-height:330px;}
+}
+@media(max-width:700px){
+  .services-index-bar{top:84px;}
+  .index-bar-container{min-height:auto;padding-top:12px;padding-bottom:12px;}
+  .index-bar-links{justify-content:flex-start;overflow-x:auto;scrollbar-width:none;}
+  .index-bar-links::-webkit-scrollbar{display:none;}
+  .index-bar-link{min-width:max-content;padding:10px 16px;font-size:13px;}
+  .comunidad-hero-copy h1{font-size:42px !important;}
+  .comunidad-hero-image,.comunidad-hero-image img{min-height:260px;}
+}
+</style>
+
+
+<style id="passenger-community-images">
+  .passenger-benefits-visual{
+    display:grid;
+    grid-template-columns:1.15fr .85fr;
+    gap:28px;
+    align-items:center;
+    margin:0 0 42px;
+    padding:24px;
+    border:1px solid rgba(255,255,255,.09);
+    border-radius:26px;
+    background:linear-gradient(145deg,rgba(18,25,31,.98),rgba(11,15,20,.98));
+    overflow:hidden;
+  }
+  .passenger-benefits-visual img{
+    width:100%;
+    height:310px;
+    object-fit:cover;
+    object-position:center;
+    border-radius:20px;
+    border:1px solid rgba(255,255,255,.09);
+  }
+  .passenger-benefits-copy h3{margin:8px 0 14px;font-size:clamp(26px,3vw,40px)}
+  .passenger-benefits-copy p{margin:0;color:var(--color-text-light);line-height:1.75}
+  #comunidad .passenger-card-image{
+    width:calc(100% + 48px) !important;
+    height:245px !important;
+    margin:-24px -24px 22px;
+    padding:0;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    overflow:hidden;
+    border-bottom:1px solid rgba(255,255,255,.08);
+    background:
+      radial-gradient(circle at 50% 45%, rgba(140,191,38,.14), transparent 58%),
+      #0b0f14;
+  }
+  #comunidad .passenger-card-image img{
+    width:100% !important;
+    min-width:100% !important;
+    max-width:none !important;
+    height:100% !important;
+    min-height:100% !important;
+    display:block !important;
+    object-fit:cover !important;
+    object-position:center !important;
+    border-radius:0;
+    transition:transform .4s ease;
+  }
+  #comunidad .comunidad-block-card:hover .passenger-card-image img{transform:scale(1.025)}
+  @media(max-width:850px){
+    .passenger-benefits-visual{grid-template-columns:1fr;padding:18px}
+    .passenger-benefits-visual img{height:250px}
+    #comunidad .passenger-card-image{height:220px}
+  }
+</style>
+</head>
+<body>
+
+  <!-- Sticky Navbar (Header) -->
+  <header class="header" id="header">
+    <div class="container navbar">
+      <a href="index.html" class="logo" id="nav-logo" aria-label="ExpressGO Inicio">
+        <img src="img/assets/logo-expressgo.png" alt="ExpressGO" class="logo-img">
+      </a>
+      
+      <!-- Desktop Navigation Menu -->
+      <nav aria-label="Menú principal">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="index.html#nosotros" class="nav-link">Nosotros</a></li>
+          <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+          <li><a href="comunidad.html#conductores" class="nav-link">Conductores</a></li>
+          <li><a href="comunidad.html#comunidad" class="nav-link">Comunidad</a></li>
+          <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+        </ul>
+      </nav>
+      
+      <!-- Header CTAs -->
+      <div class="nav-actions">
+        <a href="index.html#rutas" class="btn btn-secondary" id="nav-search-btn">Buscar Ruta</a>
+        <a href="index.html#registro" class="btn btn-primary" id="nav-register-btn">Registrarse</a>
+      </div>
+      
+      <!-- Mobile Menu Trigger -->
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú de navegación" aria-controls="mobile-drawer" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Off-canvas Navigation Drawer -->
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+  <div class="mobile-nav-drawer" id="mobile-drawer" aria-label="Menú móvil">
+    <ul class="nav-menu">
+      <li><a href="index.html" class="nav-link">Inicio</a></li>
+      <li><a href="index.html#nosotros" class="nav-link">Nosotros</a></li>
+      <li><a href="servicios.html" class="nav-link">Servicios</a></li>
+      <li><a href="comunidad.html#conductores" class="nav-link">Conductores</a></li>
+      <li><a href="comunidad.html#comunidad" class="nav-link">Comunidad</a></li>
+      <li><a href="contacto.html" class="nav-link">Contacto</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a href="index.html#rutas" class="btn btn-secondary">Buscar Ruta</a>
+      <a href="index.html#registro" class="btn btn-primary">Registrarse</a>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main style="padding-top: 104px;">
+    
+    <!-- Hero Section -->
+    <section class="services-hero comunidad-hero bg-dark-gradient bg-dark-grid">
+      <div class="glow-green" style="top: 6%; right: 8%;"></div>
+      <div class="container">
+        <div class="comunidad-hero-grid">
+          <div class="comunidad-hero-copy reveal">
+            <span class="eyebrow">ECOSISTEMA EXPRESSGO</span>
+            <h1 class="text-gradient-green">Cada viaje abre nuevas oportunidades.</h1>
+            <p class="description">ExpressGO conecta pasajeros, conductores y comunidad mediante una experiencia de movilidad compartida que recompensa la constancia y mejora con cada recorrido.</p>
+          </div>
+          <div class="comunidad-hero-image reveal">
+            <img src="img/Pasajeros,conductores y comunidad/conductor 1.png" alt="Conductor de ExpressGO junto a una furgoneta">
+            <div class="comunidad-hero-badge"><i data-lucide="users"></i> Conductores que hacen crecer la comunidad</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sticky Service Index Bar -->
+    <div class="services-index-bar" id="services-index-bar">
+      <div class="container index-bar-container" style="justify-content: center;">
+        <ul class="index-bar-links">
+          <li><a href="#conductores" class="index-bar-link active"><i data-lucide="award"></i> Conductores</a></li>
+          <li><a href="#comunidad" class="index-bar-link"><i data-lucide="users"></i> Comunidad y GoPoints</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container section-padding comunidad-blocks-wrapper">
+      
+      <!-- 1. SECTION: Conductores -->
+      <section id="conductores" style="scroll-margin-top: 160px;">
+
+        <!-- =====================================================
+             CONDUCTORES QUE YA CRECEN CON EXPRESSGO
+        ====================================================== -->
+        <div class="driver-experience-section reveal">
+
+          <div class="driver-experience-hero">
+            <div>
+              <span class="eyebrow">COMUNIDAD DE CONDUCTORES</span>
+              <h2 class="driver-experience-title">
+                Conductores que <span>crecen con ExpressGO.</span>
+              </h2>
+              <p class="comunidad-intro">
+                Nuestra plataforma está pensada para que los conductores
+                organicen mejor sus recorridos, reciban reconocimiento por
+                su desempeño y accedan a nuevas oportunidades.
+              </p>
+              <a href="contacto.html?tipo=conductor" class="btn btn-primary">
+                Unirme a ExpressGO
+              </a>
+            </div>
+
+            <div class="driver-team-photo">
+              <img
+                src="img/conductores/equipo-conductores.jpg"
+                alt="Equipo de conductores de ExpressGO junto a sus furgonetas"
+              >
+            </div>
+          </div>
+
+          <div class="driver-benefits-row">
+
+            <article class="driver-benefit">
+              <i data-lucide="route"></i>
+              <strong>Rutas organizadas</strong>
+              <p>Mayor planificación para aprovechar mejor cada jornada.</p>
+            </article>
+
+            <article class="driver-benefit">
+              <i data-lucide="badge-dollar-sign"></i>
+              <strong>Más oportunidades</strong>
+              <p>Acceso a servicios programados y diferentes tipos de recorridos.</p>
+            </article>
+
+            <article class="driver-benefit">
+              <i data-lucide="award"></i>
+              <strong>Reconocimiento</strong>
+              <p>Puntos, niveles e insignias por constancia y buen desempeño.</p>
+            </article>
+
+            <article class="driver-benefit">
+              <i data-lucide="shield-check"></i>
+              <strong>Soporte y seguridad</strong>
+              <p>Acompañamiento dentro del ecosistema digital de ExpressGO.</p>
+            </article>
+
+          </div>
+
+          <div class="driver-testimonials-heading">
+            <span class="eyebrow">EXPERIENCIAS DE LA COMUNIDAD</span>
+            <h2>Lo que dicen nuestros conductores.</h2>
+          </div>
+
+          <div class="driver-testimonials-grid">
+
+            <article class="driver-testimonial-card">
+              <div class="driver-testimonial-content">
+                <div class="driver-profile">
+                  <img src="img/conductores/carlos.jpg" alt="Conductor Carlos" class="driver-avatar">
+                  <div>
+                    <h4>Carlos A.</h4>
+                    <span class="driver-city">Quito</span>
+                  </div>
+                </div>
+                <div class="driver-stars" aria-label="Cinco estrellas">★★★★★</div>
+                <p class="driver-comment">
+                  “Las rutas organizadas me permiten planificar mejor el día
+                  y aprovechar cada recorrido de una forma más eficiente.”
+                </p>
+              </div>
+              <img src="img/conductores/van-carlos.jpg" alt="Conductor junto a una furgoneta ExpressGO" class="driver-van-photo">
+            </article>
+
+            <article class="driver-testimonial-card">
+              <div class="driver-testimonial-content">
+                <div class="driver-profile">
+                  <img src="img/conductores/andrea.jpg" alt="Conductora Andrea" class="driver-avatar">
+                  <div>
+                    <h4>Andrea M.</h4>
+                    <span class="driver-city">Guayaquil</span>
+                  </div>
+                </div>
+                <div class="driver-stars" aria-label="Cinco estrellas">★★★★★</div>
+                <p class="driver-comment">
+                  “Me gusta que la plataforma valore la puntualidad y el buen
+                  servicio. El sistema de puntos es una gran motivación.”
+                </p>
+              </div>
+              <img src="img/conductores/van-andrea.jpg" alt="Conductora junto a una furgoneta ExpressGO" class="driver-van-photo">
+            </article>
+
+            <article class="driver-testimonial-card">
+              <div class="driver-testimonial-content">
+                <div class="driver-profile">
+                  <img src="img/conductores/jorge.jpg" alt="Conductor Jorge" class="driver-avatar">
+                  <div>
+                    <h4>Jorge R.</h4>
+                    <span class="driver-city">Cuenca</span>
+                  </div>
+                </div>
+                <div class="driver-stars" aria-label="Cinco estrellas">★★★★★</div>
+                <p class="driver-comment">
+                  “ExpressGO me ayuda a mantener una jornada más ordenada y
+                  a brindar una mejor experiencia a los pasajeros.”
+                </p>
+              </div>
+              <img src="img/conductores/van-jorge.jpg" alt="Conductor junto a una furgoneta ExpressGO" class="driver-van-photo">
+            </article>
+
+          </div>
+
+          <p class="driver-demo-note">
+            Testimonios e imágenes demostrativas para la presentación del proyecto.
+          </p>
+
+        </div>
+
+        <div class="comunidad-section-header reveal">
+          <span class="eyebrow">PROGRAMA DE CONDUCTORES</span>
+          <h2>Tu esfuerzo te lleva más lejos.</h2>
+          <p class="comunidad-intro">En ExpressGO, el crecimiento de los conductores es una prioridad. Diseñamos un entorno para que puedas desarrollarte, obtener insignias y acceder a reconocimientos por tu constancia y excelente servicio.</p>
+        </div>
+
+        <div class="comunidad-cards-grid reveal">
+          <!-- Points System -->
+          <div class="comunidad-block-card">
+            <div class="experience-card-icon"><i data-lucide="star"></i></div>
+            <h3>Sistema de puntos</h3>
+            <p>Los conductores podrán acumular puntos mediante acciones positivas dentro de la plataforma que destaquen su calidad de servicio.</p>
+            <ul class="comunidad-list">
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Completar viajes programados</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Mantener buenas calificaciones de usuarios</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Cumplir con puntualidad en las recogidas</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Mantener constancia y regularidad</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Cumplir con los altos estándares de servicio</li>
+            </ul>
+          </div>
+
+          <!-- Levels System -->
+          <div class="comunidad-block-card">
+            <div class="experience-card-icon"><i data-lucide="trending-up"></i></div>
+            <h3>Sistema de niveles</h3>
+            <p>El crecimiento y la constancia dentro de la plataforma se representan a través de diferentes niveles de reconocimiento para el perfil del conductor.</p>
+            <ul class="comunidad-list">
+              <li class="comunidad-list-item"><i data-lucide="check"></i> <strong>Conductor Express</strong> - Nivel inicial</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> <strong>Conductor Plata</strong> - Mayor experiencia</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> <strong>Conductor Oro</strong> - Alto desempeño y regularidad</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> <strong>Conductor Elite</strong> - Máximo estándar de la plataforma</li>
+            </ul>
+          </div>
+
+          <!-- Conductor Oro -->
+          <div class="comunidad-block-card">
+            <div class="experience-card-icon"><i data-lucide="award"></i></div>
+<h3>Conductor Oro</h3>
+            <p>Un reconocimiento destacado para conductores que demuestren un alto compromiso y calidad en cada viaje de furgoneta.</p>
+            <ul class="comunidad-list">
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Insignia exclusiva en el perfil visible de la APP</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Prioridad en programas especiales</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Acceso a beneficios potenciales de la plataforma</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Destacado en las búsquedas de los pasajeros</li>
+            </ul>
+          </div>
+
+
+          <!-- Bonificaciones por desempeño -->
+          <div class="comunidad-block-card bonus-performance-card">
+            <div class="experience-card-icon"><i data-lucide="badge-dollar-sign"></i></div>
+            <h3>Bonificaciones por desempeño</h3>
+            <p>Reconocemos el compromiso de nuestros conductores mediante incentivos especiales por su excelente desempeño dentro de la plataforma.</p>
+            <ul class="comunidad-list bonus-performance-list">
+              <li class="comunidad-list-item">
+                <i data-lucide="check"></i>
+                <span>Bono de rendimiento de <strong>hasta $25</strong> para los conductores destacados.</span>
+              </li>
+              <li class="comunidad-list-item">
+                <i data-lucide="check"></i>
+                <span>Bono de combustible de <strong>$10</strong> para abastecer el vehículo en estaciones de servicio participantes.</span>
+              </li>
+              <li class="comunidad-list-item">
+                <i data-lucide="check"></i>
+                <span>Reconocimiento por puntualidad, calidad del servicio y excelentes calificaciones.</span>
+              </li>
+            </ul>
+            <div style="font-size: 11px; color: var(--color-gray); margin-top: auto;">
+              * Incentivos sujetos al cumplimiento de los criterios de desempeño de ExpressGO.
+            </div>
+          </div>
+
+          <!-- Sorteos y Campañas -->
+          <div class="comunidad-block-card">
+            <div class="experience-card-icon"><i data-lucide="gift"></i></div>
+            <h3>Insignias y sorteos semestrales</h3>
+            <p>Incentivamos la dedicación diaria mediante un sistema de insignias digitales y sorteos especiales programados.</p>
+            <ul class="comunidad-list">
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Insignias: "Excelente Servicio", "Siempre Puntual" y "Mejor Valorado"</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Participación en campañas semestrales según actividad</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Puntos acumulados válidos para el ingreso a campañas</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Reconocimiento por hitos de viajes logrados (ej: 500 Viajes)</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="comunidad-warning-box reveal">
+          <i data-lucide="info" style="color: var(--color-primary); float: left; margin-right: 12px; width: 20px; height: 20px;"></i>
+          <span><strong>Nota aclaratoria:</strong> Todos los beneficios, insignias, niveles y campañas especiales del programa de conductores están sujetos a la validación con información operacional y a las reglas comerciales vigentes de la plataforma al momento del lanzamiento comercial.</span>
+        </div>
+
+        <div class="comunidad-action-footer reveal">
+          <a href="contacto.html?tipo=conductor" class="btn btn-primary">Quiero ser conductor</a>
+        </div>
+
+</section>
+
+      <!-- 2. SECTION: Comunidad -->
+      <section id="comunidad" style="scroll-margin-top: 160px; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 80px;">
+        <div class="comunidad-section-header reveal">
+          <span class="eyebrow">BENEFICIOS PARA PASAJEROS</span>
+          <h2>Viaja con ExpressGO y disfruta de más beneficios.</h2>
+          <p class="comunidad-intro">Además de un transporte cómodo y organizado, los pasajeros de ExpressGO pueden acceder a programas de fidelización, promociones especiales y recompensas diseñadas para mejorar su experiencia en cada viaje.</p>
+        
+        </div>
+
+        <div class="passenger-benefits-visual reveal">
+          <div class="passenger-benefits-copy">
+            <span class="eyebrow">COMUNIDAD EXPRESSGO</span>
+            <h3>Viajar también puede recompensarte.</h3>
+            <p>Con cada recorrido, los pasajeros forman parte de una comunidad que premia la constancia, facilita el acceso a promociones y mejora la experiencia dentro del ecosistema ExpressGO.</p>
+          </div>
+          <img src="img/comunidad-beneficios/pasajeros-hero.jpg" alt="Pasajera utilizando los beneficios de ExpressGO">
+        </div>
+
+        <div class="comunidad-warning-box reveal" style="margin-bottom:40px;">
+          <i data-lucide="user-round" style="color: var(--color-primary); float:left; margin-right:12px; width:20px; height:20px;"></i>
+          <span><strong>Beneficios exclusivos para pasajeros:</strong> Los siguientes programas están dirigidos a los usuarios que utilizan ExpressGO para realizar sus viajes y forman parte del sistema de fidelización y recompensas de la plataforma.</span>
+        </div>
+
+        <div class="comunidad-cards-grid triple reveal">
+          <!-- GoPoints -->
+          <div class="comunidad-block-card">
+            <div class="passenger-card-image" style="width:calc(100% + 48px)!important;height:245px!important;overflow:hidden!important"><img style="width:100%!important;min-width:100%!important;max-width:none!important;height:100%!important;min-height:100%!important;object-fit:cover!important;object-position:center 22%!important;display:block!important" src="img/comunidad-beneficios/gopoints.jpg?v=2" alt="Aplicación GoPoints de ExpressGO"></div>
+            <div class="experience-card-icon"><i data-lucide="badge-dollar-sign"></i></div>
+            <h3>GoPoints™</h3>
+            <h4>Muévete. Acumula. Disfruta.</h4>
+            <p>GoPoints™ será el sistema de puntos de ExpressGO. Pasajeros y conductores acumulan puntos mediante la interacción normal en la APP:</p>
+            <ul class="comunidad-list">
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Pasajeros: realizar viajes o usar servicios seleccionados</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Conductores: completar trayectos y recibir valoraciones</li>
+            </ul>
+          </div>
+
+          <!-- GoPoints Benefits -->
+          <div class="comunidad-block-card">
+            <div class="passenger-card-image" style="width:calc(100% + 48px)!important;height:245px!important;overflow:hidden!important"><img style="width:100%!important;min-width:100%!important;max-width:none!important;height:100%!important;min-height:100%!important;object-fit:cover!important;object-position:center 35%!important;display:block!important" src="img/comunidad-beneficios/beneficios-gopoints.jpg?v=2" alt="Pasajera recibiendo beneficios de GoPoints"></div>
+            <div class="experience-card-icon"><i data-lucide="percent"></i></div>
+            <h3>Beneficios de GoPoints™</h3>
+            <p>El uso continuado de furgonetas ExpressGO te permite acceder a una variedad de ventajas potenciales.</p>
+            <ul class="comunidad-list">
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Promociones especiales de temporada</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Descuentos en tarifas seleccionadas</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Campañas de fidelización exclusivas</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Acceso a recompensas dentro del ecosistema</li>
+            </ul>
+            <div style="font-size: 11px; color: var(--color-gray); margin-top: auto;">* No se publican ni aplican equivalencias económicas directas de puntos a dinero.</div>
+          </div>
+
+          <!-- ExpressPass -->
+          <div class="comunidad-block-card">
+            <div class="passenger-card-image" style="width:calc(100% + 48px)!important;height:245px!important;overflow:hidden!important"><img style="width:100%!important;min-width:100%!important;max-width:none!important;height:100%!important;min-height:100%!important;object-fit:cover!important;object-position:center 18%!important;display:block!important" src="img/comunidad-beneficios/expresspass.jpg?v=2" alt="Aplicación ExpressPass para usuarios frecuentes"></div>
+            <div class="experience-card-icon"><i data-lucide="ticket"></i></div>
+            <h3>ExpressPass™</h3>
+            <p>Un programa proyectado para usuarios frecuentes de ExpressGO que viajan habitualmente entre sectores compatibles de las ciudades.</p>
+            <ul class="comunidad-list">
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Promociones exclusivas en rutas frecuentes</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Ventajas en reservas de asientos</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Campañas especiales intermodales</li>
+              <li class="comunidad-list-item"><i data-lucide="check"></i> Acceso anticipado a nuevas rutas y horarios</li>
+            </ul>
+            <div style="font-size: 11px; color: var(--color-gray); margin-top: auto;">* ExpressPass™ no representa una membresía pagada en esta fase inicial.</div>
+          </div>
+        </div>
+
+        <div class="comunidad-action-footer reveal">
+          <a href="contacto.html?motivo=comunidad" class="btn btn-primary">Quiero conocer más</a>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <a href="index.html" class="logo" style="margin-bottom: 10px;">
+            <img src="img/assets/logo-expressgo.png" alt="ExpressGO" class="logo-img">
+          </a>
+          <p style="font-size: 14px; color: var(--color-gray); line-height: 1.6;">ExpressGO es una APP de movilidad inteligente que conecta pasajeros, furgonetas y empresas mediante rutas optimizadas en Ecuador.</p>
+          <div class="footer-social-icons">
+            <a href="https://www.facebook.com" class="social-icon-btn" aria-label="Facebook ExpressGO" target="_blank" rel="noopener"><i data-lucide="facebook" style="width: 18px; height: 18px;"></i></a>
+            <a href="https://www.instagram.com" class="social-icon-btn" aria-label="Instagram ExpressGO" target="_blank" rel="noopener"><i data-lucide="instagram" style="width: 18px; height: 18px;"></i></a>
+            <a href="https://www.tiktok.com" class="social-icon-btn" aria-label="TikTok ExpressGO" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:18px; height:18px;"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
+            <a href="https://www.linkedin.com" class="social-icon-btn" aria-label="LinkedIn ExpressGO" target="_blank" rel="noopener"><i data-lucide="linkedin" style="width: 18px; height: 18px;"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-col">
+          <span class="footer-col-title">Movilidad</span>
+          <ul class="footer-links">
+            <li><a href="index.html#nosotros">Qué es ExpressGO</a></li>
+            <li><a href="index.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <span class="footer-col-title">Servicios</span>
+          <ul class="footer-links">
+            <li><a href="index.html#taxi-ruta">Taxi Ruta Inteligente</a></li>
+            <li><a href="servicios.html#express-cargo">Express Cargo</a></li>
+            <li><a href="servicios.html#express-mujer">Express Mujer</a></li>
+            <li><a href="servicios.html#pettrip">PetTrip</a></li>
+            <li><a href="servicios.html#movepack">MovePack</a></li>
+            <li><a href="servicios.html#escapia">Escapia</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <span class="footer-col-title">Legal</span>
+          <ul class="footer-links">
+            <li><a href="#footer">Política de privacidad</a></li>
+            <li><a href="#footer">Términos y condiciones</a></li>
+            <li><a href="#footer">Uso de datos personales</a></li>
+            <li><a href="#footer">Política de cookies</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <span class="footer-copyright">© 2026 ExpressGO. Todos los derechos reservados.</span>
+        <span style="font-size: 13px; color: var(--color-gray);">Quito - Guayaquil - Cuenca - Manta, Ecuador</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Support Widget -->
+  <div class="support-widget" id="support-widget">
+    <div class="support-tooltip">¿Necesitas ayuda?</div>
+    <button class="support-btn" id="support-floating-button" aria-label="Abrir soporte técnico" aria-haspopup="true" aria-expanded="false">
+      <i data-lucide="message-circle"></i>
+      <span class="support-btn-text">¿Necesitas ayuda?</span>
+    </button>
+    
+    <!-- Support Panel -->
+    <div class="support-panel" id="support-panel" aria-hidden="true">
+      <div class="support-panel-header">
+        <h3>Hola, ¿cómo podemos ayudarte?</h3>
+        <button class="support-panel-close" id="support-panel-close" aria-label="Cerrar soporte">&times;</button>
+      </div>
+      <div class="support-panel-body">
+        <!-- Step 1: Support Categories -->
+        <div class="support-options-list" id="support-options-list">
+          <p style="font-size: 14px; margin-bottom: 16px; color: var(--color-text-light);">Selecciona el tipo de ayuda que necesitas:</p>
+          <button class="support-option-btn" data-category="ruta">
+            <i data-lucide="route"></i>
+            <span>Dudas sobre una ruta</span>
+          </button>
+          <button class="support-option-btn" data-category="registro">
+            <i data-lucide="user"></i>
+            <span>Problemas con mi registro</span>
+          </button>
+          <button class="support-option-btn" data-category="soporte">
+            <i data-lucide="wrench"></i>
+            <span>Soporte técnico</span>
+          </button>
+          <button class="support-option-btn" data-category="general">
+            <i data-lucide="help-circle"></i>
+            <span>Consulta general</span>
+          </button>
+        </div>
+        
+        <!-- Step 2: Support Form -->
+        <div class="support-form-container" id="support-form-container">
+          <button class="support-back-btn" id="support-back-btn"><i data-lucide="chevron-left" style="width: 14px; height: 14px; display: inline-block; vertical-align: middle;"></i> Volver</button>
+          <h4 id="support-category-title">Consulta</h4>
+          <form id="support-internal-form">
+            <input type="hidden" id="support-category-hidden" value="general">
+            <div style="display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px;">
+              <div class="input-group">
+                <label for="sup-name" style="font-size: 11px;">Nombre</label>
+                <input type="text" id="sup-name" class="input-field" style="padding: 8px 12px;" placeholder="Tu nombre" required>
+              </div>
+              <div class="input-group">
+                <label for="sup-email" style="font-size: 11px;">Correo electrónico</label>
+                <input type="email" id="sup-email" class="input-field" style="padding: 8px 12px;" placeholder="correo@ejemplo.com" required>
+              </div>
+              <div class="input-group">
+                <label for="sup-phone" style="font-size: 11px;">Teléfono</label>
+                <input type="tel" id="sup-phone" class="input-field" style="padding: 8px 12px;" placeholder="Ej: 0987654321" required>
+              </div>
+              <div class="input-group">
+                <label for="sup-user-type" style="font-size: 11px;">Tipo de usuario</label>
+                <select id="sup-user-type" class="input-field" style="padding: 8px 12px; height: 42px;">
+                  <option value="pasajero">Pasajero</option>
+                  <option value="conductor">Conductor</option>
+                  <option value="empresa">Empresa</option>
+                </select>
+              </div>
+              <div class="input-group">
+                <label for="sup-desc" style="font-size: 11px;">Descripción del problema</label>
+                <textarea id="sup-desc" class="input-field" style="padding: 8px 12px; min-height: 80px; resize: vertical;" placeholder="Describe tu problema o consulta..." required></textarea>
+              </div>
+              <div class="input-group">
+                <label for="sup-file" style="font-size: 11px;">Adjuntar captura (opcional)</label>
+                <input type="file" id="sup-file" class="input-field" style="padding: 6px 12px; font-size: 12px;" accept="image/*">
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; min-height: 40px; padding: 10px;">Enviar solicitud</button>
+          </form>
+          
+          <!-- Success State -->
+          <div class="form-success-message" id="support-success-message">
+            <div class="form-success-icon" style="width: 48px; height: 48px; margin-bottom: 16px;"><i data-lucide="check-circle-2"></i></div>
+            <h3 style="font-size: 18px; margin-bottom: 8px;">¡Solicitud enviada!</h3>
+            <p style="font-size: 13px; line-height: 1.5; color: var(--color-text-light);">Recibimos tu solicitud. El equipo de ExpressGO se pondrá en contacto contigo.</p>
+            <button type="button" class="btn btn-secondary" id="support-reset-btn" style="min-height: 36px; padding: 8px 16px; font-size: 12px;">Nueva consulta</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
